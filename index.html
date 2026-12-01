@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#26133f">
+<title>For My Princess ♡</title>
+<style>
+:root{--night:#170d2b;--plum:#2c1745;--pink:#ffb8d2;--rose:#ff78ad;--lav:#cbb2ff;--cream:#fff4fb;--muted:#e8d9f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 18% 15%,#60356f 0,transparent 34%),radial-gradient(ellipse at 85% 40%,#45265e 0,transparent 35%),linear-gradient(145deg,#170d2b,#28133f 55%,#130b25)}
+.stars,.hearts{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.75;animation:twinkle 3s infinite ease-in-out}.heart{position:absolute;bottom:-30px;color:#ffb8d2;opacity:0;animation:floatUp linear forwards}
+@keyframes twinkle{50%{opacity:.2;transform:scale(.6)}}@keyframes floatUp{10%{opacity:.65}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,5vw,56px);background:#170d2bcc;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
+.brand{color:var(--pink);letter-spacing:.12em;font-size:.82rem;text-transform:uppercase}nav button,.music{border:1px solid #ffb8d277;background:#ffffff0d;color:var(--cream);border-radius:999px;padding:10px 15px;cursor:pointer}
+main{width:min(100% - 32px,960px);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 10px 65px;position:relative}
+.moon{width:105px;height:105px;border-radius:50%;margin:0 auto 28px;background:radial-gradient(circle at 35% 30%,#fff9e8,#f7c9e3 42%,#bd91e9 78%);box-shadow:0 0 35px #f5b9e988,0 0 100px #b991ed44;position:relative}.moon:after{content:"";position:absolute;width:92px;height:92px;border-radius:50%;background:#291640;top:-8px;left:25px}
+.eyebrow{color:var(--lav);text-transform:uppercase;letter-spacing:.24em;font: .72rem Arial,sans-serif}.hero h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:400;line-height:.98;margin:18px 0;color:var(--cream);text-shadow:0 0 30px #f3a9d744}.hero h1 em{color:var(--pink);font-weight:400}.hero p{max-width:580px;margin:24px auto;color:var(--muted);font-size:1.12rem;line-height:1.8}
+.primary{display:inline-block;text-decoration:none;color:#351b45;background:linear-gradient(120deg,#ffd5e6,#d8c0ff);border:0;border-radius:999px;padding:14px 24px;font:600 .9rem Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 35px #e9aee633;cursor:pointer;transition:transform .2s}.primary:hover{transform:translateY(-3px)}
+section{padding:85px 0;scroll-margin-top:70px}.section-kicker{text-align:center;color:var(--lav);font: .72rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.25em}.section-title{text-align:center;font-size:clamp(2.2rem,6vw,3.8rem);font-weight:400;margin:12px 0 18px}.section-title span{color:var(--pink);font-style:italic}.intro{max-width:680px;margin:0 auto;text-align:center;color:var(--muted);line-height:1.9;font-size:1.08rem}
+.glass{background:linear-gradient(135deg,#ffffff12,#ffffff06);border:1px solid #ffffff20;border-radius:24px;box-shadow:0 18px 60px #08031155;backdrop-filter:blur(8px)}
+.story-card{max-width:720px;margin:32px auto 0;padding:clamp(24px,5vw,44px);text-align:center}.story-card .ornament{font-size:1.8rem;color:var(--pink)}.story-card p{font-size:1.12rem;line-height:2;color:var(--muted)}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.memory{min-height:210px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative;background:linear-gradient(145deg,#784b89aa,#e68db466),radial-gradient(circle at 25% 20%,#f8d3e9,#49305f 70%)}.memory:nth-child(2){background:linear-gradient(145deg,#4c3977bb,#d68cb477),radial-gradient(circle at 70% 20%,#e8d6ff,#36234d 70%)}.memory:nth-child(3){background:linear-gradient(145deg,#a45c83aa,#7857a688),radial-gradient(circle at 40% 10%,#ffd4e4,#3a2253 70%)}.memory:before{content:"✧";position:absolute;top:18px;right:22px;font-size:2.5rem;color:#fff9}.memory small{font: .68rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#ffe2f0}.memory h3{font-size:1.5rem;font-weight:400;margin:8px 0}.memory p{font-size:.92rem;line-height:1.5;color:#fff0f8;margin:0}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:32px auto 0;max-width:760px}.reason{padding:15px 17px;border-radius:14px;background:#ffffff0b;border:1px solid #ffffff14;color:var(--muted);line-height:1.5}.reason b{color:var(--pink);font-weight:400;margin-right:8px}
+.letter{max-width:760px;margin:30px auto 0;padding:clamp(24px,5vw,48px);line-height:2;font-size:1.08rem;color:var(--muted);white-space:normal}.letter p{margin:0 0 18px}.signature{font-size:1.5rem;color:var(--pink);font-style:italic;margin-top:28px}
+.final{text-align:center;padding-bottom:120px}.final .glass{max-width:720px;margin:30px auto;padding:42px 24px}.final h3{font-size:clamp(2rem,6vw,3.5rem);font-weight:400;color:var(--pink);margin:12px}.final p{color:var(--muted);line-height:1.8;max-width:520px;margin:15px auto 24px}
+footer{text-align:center;padding:25px;color:#c8afd8;font-size:.82rem;border-top:1px solid #ffffff12}
+.hidden-message{display:none;margin:25px auto 0;color:var(--pink);font-size:1.2rem;line-height:1.8;max-width:500px}.hidden-message.show{display:block;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.memory-grid{grid-template-columns:1fr}.memory{min-height:155px}.reasons{grid-template-columns:1fr}.hero p{font-size:1rem}section{padding:65px 0}.brand{font-size:.7rem}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<nav><div class="brand">A little universe for you ♡</div><button class="music" id="musicBtn" aria-label="Toggle instrumental music">♫ Play music</button></nav>
+<main>
+<header class="hero" id="home">
+  <div>
+    <div class="moon"></div><div class="eyebrow">A story written in stardust</div>
+    <h1>Happy Birthday,<br><em>My Princess</em></h1>
+    <p>Somewhere between a thousand stars and a million dreams, the universe gave me a reason to believe in magic. Today, that magic is celebrated: <strong>you</strong>.</p>
+    <a class="primary" href="#birthday">Enter your fairytale&nbsp; ✧</a>
+  </div>
+</header>
+<section id="birthday">
+  <div class="section-kicker">Chapter I · Your special day</div><h2 class="section-title">Today, the stars <span>celebrate you</span></h2>
+  <p class="intro">If I could gather every beautiful thing in the world and place it in your hands, I would. Until then, let these little words remind you how precious you are.</p>
+  <div class="glass story-card"><div class="ornament">✧ ♡ ✧</div><p>May this new chapter bring you gentle mornings, unexpected happiness, dreams that come true, and a thousand reasons to smile. May you always see in yourself the wonder that I see in you.</p><div class="ornament">☾</div></div>
+</section>
+<section id="story">
+  <div class="section-kicker">Chapter II · Little moments, big feelings</div><h2 class="section-title">Our little <span>story</span></h2>
+  <p class="intro">A few spaces for the memories that belong to the two of you. Replace these notes with your own moments and add your favourite photos when you edit the page.</p>
+  <div class="memory-grid">
+    <article class="glass memory"><small>Memory one</small><h3>The moment I smile</h3><p>Write about a moment with her that you never want to forget.</p></article>
+    <article class="glass memory"><small>Memory two</small><h3>Our little world</h3><p>Add an inside joke, a favourite conversation, or a tiny adventure.</p></article>
+    <article class="glass memory"><small>Memory three</small><h3>A day to remember</h3><p>Describe a special day and why it means so much to you.</p></article>
+  </div>
+</section>
+<section id="reasons">
+  <div class="section-kicker">Chapter III · A little list from my heart</div><h2 class="section-title">50 reasons <span>you are special</span></h2>
+  <p class="intro">And even after fifty, I know this list could keep going.</p>
+  <div class="reasons" id="reasonList"></div>
+</section>
+<section id="letter">
+  <div class="section-kicker">Chapter IV · Open when you need a reminder</div><h2 class="section-title">A letter from <span>my heart</span></h2>
+  <div class="glass letter">
+    <p>My Princess,</p>
+    <p>If the stars could speak, I would ask them to tell you how much you mean to me. If the moon could write, I would ask it to write a thousand poems about your beauty. And if the universe gave me one wish today, I would ask for more moments to make you smile.</p>
+    <p>Out of all the paths life could have taken, I am grateful that ours crossed. You make ordinary days feel a little more magical, and you remind me that some of life's greatest gifts cannot be wrapped.</p>
+    <p>I hope you never forget how worthy you are of kindness, joy, patience, and every beautiful thing your heart dreams of. I will keep cheering for you, believing in you, and wishing the very best for you.</p>
+    <p>On your birthday, I wish you a year filled with courage for the things you want to do, peace for the things you cannot control, and happiness that finds you in the smallest moments.</p>
+    <p>If I could choose you in a thousand lifetimes, I would still hope to find you in every one. Happy birthday, my favourite person. Keep shining.</p>
+    <div class="signature">With all my love, always ♡</div>
+    <p style="font-size:.78rem;color:#c8afd8;margin-top:24px">Personalise this letter with your own words before sharing.</p>
+  </div>
+</section>
+<section class="final" id="forever">
+  <div class="section-kicker">The final chapter · But never the end</div><h2 class="section-title">One last little <span>surprise</span></h2>
+  <div class="glass">
+    <div style="font-size:2rem;color:var(--pink)">✧ ☾ ✧</div>
+    <h3>To my favourite star</h3>
+    <p>Somewhere in this enormous universe, there is one person whose happiness I will always wish for. Today, and every day, I hope life gives you a beautiful reason to smile.</p>
+    <button class="primary" id="surpriseBtn">Open your final surprise ♡</button>
+    <div class="hidden-message" id="finalMessage">If I had to write our story, I wouldn't give it an ending. I'd fill it with new chapters, little adventures, laughter, growth, and countless reasons to be grateful. Happy birthday, My Princess. You are a beautiful part of my story. ❤️</div>
+  </div>
+</section>
+</main>
+<footer>Made with love, a little stardust, and a whole lot of heart · ♡</footer>
+<script>
+const starBox=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=(.25+Math.random()*.7);starBox.appendChild(s)}
+const reasons=[
+"Your smile can brighten an ordinary day.","The way you make little moments feel special.","Your own unique way of seeing the world.","The dreams you carry in your heart.","Your strength, even when things are difficult.",
+"The kindness you show.","The laughter you bring.","The person you are becoming.","Your courage to keep going.","The little things that make you, you.",
+"Your beautiful individuality.","The way you care about what matters.","Your determination.","Your honesty.","Your warmth.",
+"The memories we get to make.","The conversations I want to keep having.","The joy of seeing you happy.","Your hopes for tomorrow.","Your ability to make me smile.",
+"The way you make life feel less ordinary.","Your thoughtful side.","Your silly side.","Your quiet moments.","Your big dreams.","Your effort, even when nobody sees it.",
+"The light you bring into a room.","Your laugh.","Your patience.","Your creativity.","Your gentle heart.",
+"The way you keep learning.","Your resilience.","Your little habits that make me smile.","The way you express yourself.","Your lovely surprises.",
+"The things you are passionate about.","Your ability to inspire.","The comfort of talking with you.","Your one-of-a-kind personality.","The happiness you deserve.",
+"The way you make memories meaningful.","Your potential for wonderful things.","The sparkle in your eyes when you're excited.","Your hopes and plans.","Your courage to be yourself.",
+"The way you make today worth celebrating.","All the little stories still waiting for us.","The chance to cheer you on.","Simply because you are you.","And a thousand reasons I haven't found words for yet."
+];
+const list=document.getElementById('reasonList');reasons.forEach((r,i)=>{const d=document.createElement('div');d.className='reason';d.innerHTML='<b>'+String(i+1).padStart(2,'0')+'.</b>'+r;list.appendChild(d)});
+document.getElementById('surpriseBtn').addEventListener('click',()=>{document.getElementById('finalMessage').classList.add('show');document.getElementById('surpriseBtn').textContent='A little love, just for you ♡';for(let i=0;i<18;i++)setTimeout(makeHeart,i*100)});
+function makeHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['♡','✧','♥'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'%';h.style.fontSize=(12+Math.random()*20)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),10500)}
+setInterval(()=>{if(Math.random()>.45)makeHeart()},1200);
+// Original, gentle arpeggiated tones generated locally; no external audio or copyrighted track.
+let audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
+const notes=[261.63,329.63,392.00,493.88,392.00,329.63,293.66,349.23,440.00,523.25,440.00,349.23];
+function playNote(){if(!audioCtx||!musicOn)return;const now=audioCtx.currentTime;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.045,now+.08);gain.gain.exponentialRampToValueAtTime(.0001,now+1.5);osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+1.55)}
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();musicOn=!musicOn;if(musicOn){playNote();musicTimer=setInterval(playNote,620);musicBtn.textContent='♫ Pause music'}else{clearInterval(musicTimer);musicBtn.textContent='♫ Play music'}});
+</script>
+</body></html>
